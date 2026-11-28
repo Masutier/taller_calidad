@@ -1,7 +1,7 @@
 function calcularPromedio(notas) {
-    var suma = 0;
-    for (var i = 0; i < notas.length; i++) {
-        suma = suma + notas[i];
+    let suma = 0;
+    for (const element of notas) {
+        suma = suma + element;
     }
     return suma / notas.length;
 }
@@ -11,11 +11,12 @@ function estado(p) {
         return 'Aprobado';
     } else {
         if (p >= 2) {
-        return 'Recupera';
+            return 'Recupera';
         } else {
-        return 'Reprobado';
+            return 'Reprobado';
         }
     }
 }
 
 module.exports = { calcularPromedio, estado };
+
